@@ -4,7 +4,7 @@
 
 Antes de empezar a generar código en java, seria de utilidad que perdamos una media hora en entender los conceptos básicos de la programación funcional. Por tal motivo durante las primeras secciones solo me voy a dedicar en exponer los conceptos que me ayudaron a comprender este hermoso paradigma. 
 
->    Nota: Las personas que tengan un conocimiento sobre la programación funcional y su interés este solo en cómo se puede aplicar en java, pueden ir directamente al capítulo XXX. 
+>    Nota: Las personas que tengan un conocimiento sobre la programación funcional y su interés este solo en cómo se puede aplicar en java, pueden ir directamente al [capítulo XXX]().
 
 ## ¿Qué es la programación funcional?
 
@@ -16,7 +16,22 @@ Una característica importe para entender la programación funcional, es la capa
 
 Considero que estos son los puntos que tenemos que tener presente, a la hora de adentrarnos dentro de la programación funcional. Aunque es verdad, que estoy dejando de lado muchas características interesantes. Pero esto lo hago con el objetivo de mantener un cierto grado de simplicidad, en nuestro primer acercamiento. 
 
+## Ventajas
 
+* **Legibilidad:** Al centrarnos en que resolver y no en el cómo, se obtiene un código más limpio, con funciones más explicitas y reducidas las que se especializan en resolver un solo problema. 
+* **Testing:** Se simplifica la tarea de creación de test, debido a que nuestro código está separado o estructurado en funciones pequeñas. Esto se hace más evidente o notorio cuando trabajamos con [funciones puras](Agregar link).
+* **Concurrencia:** Se puede realizar programas concurrentes de una manera más simple y dinámica. 
+* **Sin estados:** Los programas no tienen estado.
+* Fácil de combinar con la programación imperativa y orientada a objetos
+* Código más preciso y más corto
+
+## Inconvenientes
+* Los datos (por ejemplo, las variables) no se pueden modificar
+* No se permite el acceso eficiente a grandes cantidades de datos
+* No se recomienda para conexiones a bases de datos y servidores
+* No es adecuado para muchas recursiones de la misma pila
+* La programación recurrente puede dar lugar a errores graves
+* No apto para todas las tareas
 
 ***
 
