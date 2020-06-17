@@ -9,7 +9,32 @@ La peculiaridad que tiene las funciones, dentro de la programación funciona es 
 ## Tipos de funciones
 
 ### Funciones puras
+Es una función que siempre genera el mismo resultado, para los mismos parámetros de entrada. Este tipo de funciones tiene la ventaja de ser deterministas, lo que facilita la creación de sus test.
+
+Además, tiene la característica de no depender de terceros para funcionar, como puede ser Archivos, Base de datos, Internet, etc.
+
+Otra característica importante de las funciones puras es que no generan efectos secundarios. 
+
+**Efectos secundarios**
+Todo cambio observable desde fuera del sistema es un efecto secundario. Ejemplos de efectos secundarios típicos que se nos puede presentar durante la creación de un sistema son:
+* Cambiar datos de una base de datos.
+* Crea un archivo
+* Modifica el sistema
 
 ### Funciones impuras
+Simplemente son aquellas funciones que no son puras.
 
+### Regla de invocación
+
+    Función | Puede invocar: | Puede invocar:
+            |     Pura       |    Impura:
+    --------|----------------|---------------
+    pura    |      yes       |      no
+    impura  |      yes       |     yes
+
+El objetivo de la tabla es remarcar el echo, de que si estamos trabajando sobre una función pura y realizamos una llamada impura, la función que estamos construyendo automáticamente se convierte en una función impura.
+
+## Funciones de orden mayor
+
+> <<A continuación>>
 
