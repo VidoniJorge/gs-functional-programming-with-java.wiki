@@ -13,7 +13,9 @@ Es una función que siempre genera el mismo resultado, para los mismos parámetr
 
 Además, tiene la característica de no depender de terceros para funcionar, como puede ser Archivos, Base de datos, Internet, etc.
 
-Otra característica importante de las funciones puras es que no generan efectos secundarios. 
+Otra característica importante de las funciones puras es que no generan efectos secundarios.
+
+> Se puede encontrar un ejemplo de función pura en el método **funcionPura** dentro de la clase  **com.jlv.java.functional.funcion.Funcion**
 
 **Efectos secundarios**
 Todo cambio observable desde fuera del sistema es un efecto secundario. Ejemplos de efectos secundarios típicos que se nos puede presentar durante la creación de un sistema son:
@@ -35,6 +37,10 @@ Simplemente son aquellas funciones que no son puras.
 El objetivo de la tabla es remarcar el echo, de que si estamos trabajando sobre una función pura y realizamos una llamada impura, la función que estamos construyendo automáticamente se convierte en una función impura.
 
 ## Funciones de orden mayor
+Dentro de las ciencias de computación, se denomina **funciones de orden mayor** a funciones que cumpla al menos una de las siguientes condiciones:
+* Temas una o más funciones como entrada.
+* Devolver una función como salida.
 
-> <<A continuación>>
+
+
 
