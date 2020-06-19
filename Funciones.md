@@ -15,7 +15,7 @@ Además, tiene la característica de no depender de terceros para funcionar, com
 
 Otra característica importante de las funciones puras es que no generan efectos secundarios.
 
-> Se puede encontrar un ejemplo de función pura en el método **funcionPura** dentro de la clase  **com.jlv.java.functional.funcion.Funcion**
+> Se puede encontrar un ejemplo de función pura en el método **calcularCuadrado** dentro de la clase  **com.jlv.java.functional.funcion.Funcion**
 
 **Efectos secundarios**
 Todo cambio observable desde fuera del sistema es un efecto secundario. Ejemplos de efectos secundarios típicos que se nos puede presentar durante la creación de un sistema son:
@@ -38,9 +38,10 @@ El objetivo de la tabla es remarcar el echo, de que si estamos trabajando sobre 
 
 ## Funciones de orden mayor
 Dentro de las ciencias de computación, se denomina **funciones de orden mayor** a funciones que cumpla al menos una de las siguientes condiciones:
-* Temas una o más funciones como entrada.
+* Tener una o más funciones como entrada.
 * Devolver una función como salida.
 
+> Dentro del método **procesarCalculo** se puede observar un ejemplo de una función de orden mayor, que recibe una función como parámetro de entrada.
 
-
-
+## Funciones lambda
+<<A continuación>>
