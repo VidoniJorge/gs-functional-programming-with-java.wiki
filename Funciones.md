@@ -44,4 +44,13 @@ Dentro de las ciencias de computación, se denomina **funciones de orden mayor**
 > Dentro del método **procesarCalculo** se puede observar un ejemplo de una función de orden mayor, que recibe una función como parámetro de entrada.
 
 ## Funciones lambda
-<<A continuación>>
+Sus orígenes se remontan a los años 30, cuando Alonzo Church y Stephen Kleene utilizan el [cálculo lambda](https://es.wikipedia.org/wiki/C%C3%A1lculo_lambda) para resolver el [Entscheidungsproblem](https://es.wikipedia.org/wiki/Entscheidungsproblem). Por fortuna, no es necesario que nos preocupemos por sus orígenes matemáticos y podemos definirlo de una forma más simple.
+
+En el ámbito de la programación, las funciones lambdas son funciones anónimas, o lo que es lo mismo, funciones que no tienen nombre. 
+
+Es aconsejable que las funciones lambdas contengan una lógica simple.
+
+### Formas de las expresiones lambda
+<<continuar>>
+
+
