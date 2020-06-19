@@ -4,8 +4,6 @@
 
 Antes de empezar a generar código en java, seria de utilidad que perdamos una media hora en entender los conceptos básicos de la programación funcional. Por tal motivo durante las primeras secciones solo me voy a dedicar en exponer los conceptos que me ayudaron a comprender este hermoso paradigma. 
 
->    Nota: Las personas que tengan un conocimiento sobre la programación funcional y su interés este solo en cómo se puede aplicar en java, pueden ir directamente al [capítulo XXX]().
-
 ## ¿Qué es la programación funcional?
 
 Durante mis primeros pasos, cuanto intenté encontrar la respuesta a esta pregunta me topé con muchas definiciones, pero ninguna que me hiciera entender el objetivo o las características de la programación funcional. Por lo que voy a tratar de expresas una definición, destacando los puntos que considero clave. Dejando de lado la parte matemática.
