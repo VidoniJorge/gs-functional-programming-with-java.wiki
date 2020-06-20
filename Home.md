@@ -39,4 +39,5 @@ Considero que estos son los puntos que tenemos que tener presente, a la hora de 
  * [www.ionos.es](https://www.ionos.es/digitalguide/paginas-web/desarrollo-web/paradigmas-de-programacion/)
  * https://blog.thedojo.mx/2019/03/30/que-es-la-programacion-funcional.html
  * https://www.youtube.com/watch?v=plRF1dSXzqU
+ * https://www.genbeta.com/desarrollo/entendiendo-la-inmutabilidad-que-es-para-que-sirve-y-como-usarla
 
