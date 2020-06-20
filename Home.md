@@ -17,7 +17,7 @@ Considero que estos son los puntos que tenemos que tener presente, a la hora de 
 ## Ventajas
 
 * **Legibilidad:** Al centrarnos en que resolver y no en el cómo, se obtiene un código más limpio, con funciones más explicitas y reducidas las que se especializan en resolver un solo problema. 
-* **Testing:** Se simplifica la tarea de creación de test, debido a que nuestro código está separado o estructurado en funciones pequeñas. Esto se hace más evidente o notorio cuando trabajamos con [funciones puras](https://github.com/VidoniJorge/C_Java_FunctionalProgramming/wiki/Funciones).
+* **Testing:** Se simplifica la tarea de creación de test, debido a que nuestro código está separado o estructurado en funciones pequeñas. Esto se hace más evidente o notorio cuando trabajamos con [funciones puras](https://github.com/VidoniJorge/C_Java_FunctionalProgramming/wiki/Funciones/_edit#funciones-puras).
 * **Concurrencia:** Se puede realizar programas concurrentes de una manera más simple y dinámica. 
 * **Sin estados:** Los programas no tienen estado.
 * Fácil de combinar con la programación imperativa y orientada a objetos
