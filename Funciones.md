@@ -51,6 +51,11 @@ En el ámbito de la programación, las funciones lambdas son funciones anónimas
 Es aconsejable que las funciones lambdas contengan una lógica simple.
 
 ### Formas de las expresiones lambda
-<<continuar>>
+La sintaxis general de una expresión la tiene la forma:
+
+> (parámetros de entrada) => expresión
+
+
+
 
 
