@@ -9,8 +9,8 @@ La forma de crear una variable que almacene nuestra función es la siguiente
 
     Function<T, U> var1 = new Function<T,U >(){
         @Override
-        Public U apply(Y x){
-            return <lógica de la función>
+        Public U apply(T x){
+            return <lógica de la función>;
         }
     }
 
@@ -19,3 +19,28 @@ Para ejecutar la función lo único que tenemos que hacer llamar al método appl
     var1.apply(T);
 
 > Se puede encontrar un ejemplo de función pura en el método **calcularCuadrado** dentro de la clase **com.jlv.java.functional.funcion.Funcion**
+
+La forma en como se tiene que declarar las funciones es un poco sucia y verbosa, pero es bueno entender la base de como Java trabaja las funciones antes de pasar a una notación mas limpia.
+
+# Predicate
+La interfaz **Predicate** es una función que recibe de entrada algún tipo de dato y retorne un boolean. Al igual que la interfaz Function, la interfaz Predicate nos proporciona un único método que tendremos que implementar, aunque esta ves el nombre del método es **test**.
+
+La forma de crear una variable que almacene nuestro predicado es la siguiente
+    
+    Predicate<T> var1= new Predicate<T>() {
+        @Override
+        public boolean test(T x) {
+            return <lógica del predicado>;
+        }
+    };
+
+Para ejecutar el predicado lo único que tenemos que hacer llamar al método test de nuestra variable.
+
+    var1.test(T);
+
+> Se puede encontrar un ejemplo de como implementar un predicado en el método **main** dentro de la clase **com.jlv.java.functional.predicado.PredicadoAplicacion**
+
+Como veremos más adelante se utilizan mucho como filtros.
+
+# Consumer
+<< proximamente >>
