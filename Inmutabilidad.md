@@ -29,4 +29,4 @@ Dentro de **java**, cuando declaramos una clase, que queremos que sus instancias
 * **Métodos set:** Eliminamos los métodos set.
 * **Métodos get:** Cuando tengamos que retornar un objeto, en lugar de retornar una referencia a la instancia originar, lo que hacemos es retornar una copia.
 
-Dentro del paquete **com.jlv.java.functional.immutable** se deja un ejemplo de como pasar una clase mutable a inmutable, utilizando las recomendaciones anteriores. 
+> Dentro del paquete **com.jlv.java.functional.immutable** se deja un ejemplo de como pasar una clase mutable a inmutable, utilizando las recomendaciones anteriores. 
