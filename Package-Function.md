@@ -61,5 +61,20 @@ Para ejecutar el consumidor lo único que tenemos que hacer llamar al método ac
 > Se puede encontrar un ejemplo de como implementar un consumidor en el método **main** dentro de la clase **com.jlv.java.functional.consumidor.ConsumidorAplicacion**
 
 # Supplier
+La interfaz Suppplier nos provee una función que se encargara de generar o proveer datos. El método que tendremos que implementar para poder ejecutar esta funión es el **get**.
 
-<A continuación>
+La forma de crear una variable que almacene nuestro proveedor es la siguiente
+    
+    Supplier<T> var1 = new Supplier<T>() {
+        @Override
+        public T get() {
+            return <lógica del proveedor>;
+        }
+    };    
+
+Para ejecutar el proveedor lo único que tenemos que hacer llamar al método get de nuestra variable.
+
+    var1.get();
+
+> Se puede encontrar un ejemplo de como implementar un proveedor en el método **main** dentro de la clase 
+**com.jlv.java.functional.proveedor.ProveedorAplicacion**
