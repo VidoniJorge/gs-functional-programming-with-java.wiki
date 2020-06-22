@@ -43,4 +43,23 @@ Para ejecutar el predicado lo único que tenemos que hacer llamar al método tes
 Como veremos más adelante se utilizan mucho como filtros.
 
 # Consumer
-<< proximamente >>
+La interfaz **Consumer** es una función que recibe un dato y lo procesa, pero no retorna nada. El objetivo de esta funciones es consumir datos mediante la implementación del método **accept**.
+
+La forma de crear una variable que almacene nuestro consumidor es la siguiente
+
+    Consumer<T> var1= new Consumer<T>() {
+        @Override
+        public void accept(T x) {
+            <lógica de nuestro consumidor>;
+        }
+    };
+
+Para ejecutar el consumidor lo único que tenemos que hacer llamar al método accept de nuestra variable.
+
+    var1.accept(T);
+
+> Se puede encontrar un ejemplo de como implementar un consumidor en el método **main** dentro de la clase **com.jlv.java.functional.consumidor.ConsumidorAplicacion**
+
+# Supplier
+
+<A continuación>
