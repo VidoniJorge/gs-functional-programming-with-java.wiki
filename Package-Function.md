@@ -107,4 +107,23 @@ Como se puede observar, en el ejemplo se utilizo la interfaz BinaryOperator, per
 > Se puede encontrar un ejemplo de como implementar las interfaces UnaryOperator y BinaryOperatoren los métodos **ejemploUnaryOperator** y **ejemploBinaryOperator** dentro de la clase **com.jlv.java.functional.funcion.OperatorAplicacion**
 
 # BiFunction
-<<acontinuacion>>
+La ultima interfaz que quiero ver es la **BiFunction**. Si bien no tiene nada en particular, considero que nos deja las puestas abiertas para seguir investigando sobre las distintas interfaces que nos proporciona Java.
+
+La diferencia existente una **BiFunction** y una **Funtion** es la cantidad de parámetros que reciben. Las **BiFunction** nos permite declarar una función que reciba 2 parámetros de entradas, pero a diferencia del operador **BinaryOperator**, las **BiFunction** no tiene el requisito que todos los parámetros sean del mismo tipo.
+
+Nuevamente el método que tendremos que implementar es el **apply**.
+
+La forma de crear una variable que almacene nuestra función es la siguiente
+
+    BiFunction<T, U, D> var1= new BiFunction<T, U, D>(){
+        @Override
+        public D apply(T x, U y){
+            return <lógica de la función>;
+        }
+    };
+
+Para ejecutar la función lo único que tenemos que hacer llamar al método **apply** de nuestra variable.
+
+    var1.apply(T, U);
+
+> Se puede encontrar un ejemplo de como implementar una BiFunction en el método **ejemploBiFunction** dentro de la clase **com.jlv.java.functional.funcion.Funcion**
