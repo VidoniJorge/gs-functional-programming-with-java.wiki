@@ -78,3 +78,33 @@ Para ejecutar el proveedor lo único que tenemos que hacer llamar al método get
 
 > Se puede encontrar un ejemplo de como implementar un proveedor en el método **main** dentro de la clase 
 **com.jlv.java.functional.proveedor.ProveedorAplicacion**
+
+# Operators
+Los **Operators** son un tipo especial de interfaces funcionales. Tanto los parámetros de entrada como los parámetros de salida de un Operator son del mismo tipo. Ademas, todas las interfaces Operators nos pide que implementemos el método **apply**.
+
+Algunas de las interfaces Operators que podemos encontrar son:
+* UnaryOperator
+* DoubleBinaryOperator
+* DoubleUnaryOperator
+* IntUnaryOperator
+* BinaryOperator
+
+La forma de crear una variable que almacene nuestro operador es la siguiente
+
+    BinaryOperator<T> var1 = new BinaryOperator<T>() {
+        @Override
+        public T apply(T s, T s2) {
+            return <Lógica del operador>;
+        }
+    };
+
+Para ejecutar el operador lo único que tenemos que hacer llamar al método apply de nuestra variable.
+
+    var1.apply(T, T);
+
+Como se puede observar, en el ejemplo se utilizo la interfaz BinaryOperator, pero el ejemplo es valido para el resto de las interfaces lo único que cambia es la cantidad de parámetros que tiene el método apply.
+
+> Se puede encontrar un ejemplo de como implementar las interfaces UnaryOperator y BinaryOperatoren los métodos **ejemploUnaryOperator** y **ejemploBinaryOperator** dentro de la clase **com.jlv.java.functional.funcion.OperatorAplicacion**
+
+# BiFunction
+<<acontinuacion>>
