@@ -37,4 +37,8 @@ Utilizando la expresión lambda:
 
 > Se puede encontrar mas ejemplo de funciones lambdas  dentro de la clase **com.jlv.java.functional.lambda.LambdaAplicacion**
 
+## Inferencia de tipo
+
+Una expresión lambda puede ser usada para crear una instancia de una interface funcional. El tipo de interface funcional es inferida de acuerdo al contexto y funciona tanto en contextos de asignación como en invocación de métodos (parámetros). Además, el compilador infiere el tipo de los parámetros de la expresión lambda basándose en la definición del método abstracto de la interface funcional y por lo tanto no hay necesidad de escribir su tipo.
+
 Para mas informacion ver : [oracle expresiones lambda](https://www.oracle.com/lad/technical-resources/articles/java/expresiones-lambda-api-stream-java.html)
