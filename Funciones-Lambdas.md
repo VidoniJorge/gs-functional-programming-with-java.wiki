@@ -18,6 +18,23 @@ Ejemplos de expresiones lambdas
         return a * a;
     }
 
-< Continuar >
+## Funciones vs Lambdas
+
+Vamos una comparativa entre la implementación de una función que calcula el cuadrado de un número, sin utilizar y utilizando lambda.
+
+Sin utilizar la expresión lambda:
+
+    Function<Integer,Integer> cuadrado = new Function<Integer, Integer>() {
+        @Override
+        public Integer apply(Integer x) {
+            return x * x;
+        }
+    };
+
+Utilizando la expresión lambda:
+
+    Function<Integer,Integer> cuadrado = (x) -> x * x;
+
+> Se puede encontrar mas ejemplo de funciones lambdas  dentro de la clase **com.jlv.java.functional.lambda.LambdaAplicacion**
 
 Para mas informacion ver : [oracle expresiones lambda](https://www.oracle.com/lad/technical-resources/articles/java/expresiones-lambda-api-stream-java.html)
