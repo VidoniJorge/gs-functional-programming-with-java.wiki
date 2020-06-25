@@ -7,4 +7,5 @@
   * [FunctionalInterface](https://github.com/VidoniJorge/C_Java_FunctionalProgramming/wiki/FunctionalInterface)
 * [Operador referencia](https://github.com/VidoniJorge/C_Java_FunctionalProgramming/wiki/Operador-referencia)
 * [Funciones Lambdas](https://github.com/VidoniJorge/C_Java_FunctionalProgramming/wiki/Funciones-Lambdas)
+* [Composición](https://github.com/VidoniJorge/C_Java_FunctionalProgramming/wiki/Composición)
 ***
