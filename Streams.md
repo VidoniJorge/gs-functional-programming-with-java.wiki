@@ -10,6 +10,19 @@ Características de los Streams:
 * Mantiene el orden de los datos tal como están en la fuente.
 * Solo puede ser consumido una vez.
 * Son una colección auto iterable.
+* Una vez que generamos un Stream de un tipo específico, todas las operaciones van a trabajar sobre ese mismo tipo.
+* Se puede generar un Stream directamente desde una Collection.
+
+## Operaciones de Streams
+
+Cuando trabajamos cobre un Stream, lo que estaremos haciendo es ejecutar sobre este una serie de operaciones. 
+
+Los Stream tiene 2 tipos de operaciones
+* Intermedia: Son operaciones devuelven un Stream.
+* Terminales o finales: Son operaciones que no devuelven nada o devuelven algo que no es un Stream.
+
+
+
 
 
 
