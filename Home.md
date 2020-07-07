@@ -33,11 +33,15 @@ Considero que estos son los puntos que tenemos que tener presente, a la hora de 
 
 ***
 
-**_Lectura adicional:_**
+## Material adicional
+
+**_Lectura:_**
  * [dialnet](https://dialnet.unirioja.es/descarga/articulo/4902462.pdf)
  * [domingogallardo.github.io](https://domingogallardo.github.io/apuntes-lpp/teoria/tema02-programacion-funcional/tema02-programacion-funcional.html)
  * [www.ionos.es](https://www.ionos.es/digitalguide/paginas-web/desarrollo-web/paradigmas-de-programacion/)
- * https://blog.thedojo.mx/2019/03/30/que-es-la-programacion-funcional.html
- * https://www.youtube.com/watch?v=plRF1dSXzqU
- * https://www.genbeta.com/desarrollo/entendiendo-la-inmutabilidad-que-es-para-que-sirve-y-como-usarla
+ * [¿Que es la programación funcional?](https://blog.thedojo.mx/2019/03/30/que-es-la-programacion-funcional.html)
+ * [inmutabilidad](https://www.genbeta.com/desarrollo/entendiendo-la-inmutabilidad-que-es-para-que-sirve-y-como-usarla)
+ * [FunctionalInterfaces](https://howtodoinjava.com/java8/functional-interface-tutorial/)
 
+**_Videos_**
+ * https://www.youtube.com/watch?v=plRF1dSXzqU
