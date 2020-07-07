@@ -42,6 +42,7 @@ Considero que estos son los puntos que tenemos que tener presente, a la hora de 
  * [¿Que es la programación funcional?](https://blog.thedojo.mx/2019/03/30/que-es-la-programacion-funcional.html)
  * [inmutabilidad](https://www.genbeta.com/desarrollo/entendiendo-la-inmutabilidad-que-es-para-que-sirve-y-como-usarla)
  * [FunctionalInterfaces](https://howtodoinjava.com/java8/functional-interface-tutorial/)
+ * [oracle expresiones lambda](https://www.oracle.com/lad/technical-resources/articles/java/expresiones-lambda-api-stream-java.html)
 
 **_Videos_**
  * https://www.youtube.com/watch?v=plRF1dSXzqU
