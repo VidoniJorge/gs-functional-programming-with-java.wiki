@@ -23,5 +23,3 @@ Ejemplo de una interfaz funcinal creada por nosotros
     }
 
 > Se puede encontrar un ejemplo de como utilizar la interfaz recién creada dentro del método **ejemploTriFunction** de la clase **com.jlv.java.functional.funcion.Funcion**
-
-Para más información ver: [FunctionalInterfaces](https://howtodoinjava.com/java8/functional-interface-tutorial/)
