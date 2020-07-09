@@ -11,4 +11,5 @@
 * [Optional](https://github.com/VidoniJorge/C_Java_FunctionalProgramming/wiki/Optional)
 * [Stream](https://github.com/VidoniJorge/C_Java_FunctionalProgramming/wiki/Streams)
   * [Operaciones Terminales](https://github.com/VidoniJorge/C_Java_FunctionalProgramming/wiki/Stream---Operaciones-Terminales)
+  * [Operaciones Intermedias](https://github.com/VidoniJorge/C_Java_FunctionalProgramming/wiki/Operaciones-intermedias)
 ***
