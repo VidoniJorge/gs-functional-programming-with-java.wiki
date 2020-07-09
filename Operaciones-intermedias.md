@@ -31,7 +31,33 @@ La **operación map** toma cada elemento del tipo **T** del stream y devuelve un
 En otras palabas lo que hace es generar un nuevo stream con todos los elementos casteados de un tipo T a R.
 
 ## Operación intermedia - flapMap
-**<< pendiente >>**
+La **operación flatMap** es especialmente útil cuando tenemos que trabajar con un Stream dónde cada elemento en lista. Ya que nos permite aplacar este todas las listas en un solo Stream.
+
+Trataremos de traer más claridad al asunto con el siguiente ejemplo. Supongamos que tenemos una lista por provincia, cuyo contenido son las ciudades donde nuestra empresa tiene una sucursal. 
+
+Ejemplo:
+
+    private List<List<String>> getCiudades() {
+        List<String> ciudadesCapital = getList("caballito","flores","ramos");
+        List<String> ciudadesCordoba = getList("nueva cordoba","alta cordoba","villa allende");
+
+        List<List<String>> ciudades = new ArrayList<List<String>>();
+
+        ciudades.add(ciudadesCapital);
+        ciudades.add(ciudadesCordoba);
+
+        return ciudades;
+    }
+
+Ahora lo que queremos hacer es imprimir todas las ciudades. La forma clásica de resolver este problema es con 2 for anidados. Para evitar la utilización anidados, lo que podemos hacer es usar la **operación flatMap** de stream de la siguiente forma:
+
+    private void testFlatMap(){
+        List<List<String>> ciudades = getCiudades();
+            ciudades.stream().flatMap(p->
+                p.stream()
+            ).forEach(p-> System.out.println(p));
+    }
+
 
 ## Operación intermedia - distinct
 
