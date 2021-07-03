@@ -5,14 +5,13 @@ Por lo tanto **es un mecanismo por el cual podemos asegurarnos que nuestros obje
 
 **Ventajas de datos inmutables**
 * Una ves que se crea un objeto, no se puede alterar.
+   * Hace nuestro código mucho más predecible: Porque somos más cociente de donde se producen los cambios de estado.
 * Facilita crear funciones puras.
 * Facilita usar threads/concurrencia: esto se debe al punto anterior.
-* Hace nuestro código mucho mas predecible: Porque somos más cociente de donde se producen los cambios de estado.
 
 **Desventajas**
 * Se tiene que generar una nueva copia de los datos, cada ves que se quiera hacer modificaciones.
 * Requiere especial atención al diseño.
-* En lenguajes como java, existirán objetos mutables de nuestro alcance
 
 ## Inmutabilidad en Java
 
